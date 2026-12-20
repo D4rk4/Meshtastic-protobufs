@@ -83,6 +83,9 @@ message AdminMessage {
      * device-ui config
      */
     DEVICEUI_CONFIG = 9;
+
+    /* Optional WPA2 Enterprise station credentials. */
+    WIFI_ENTERPRISE_CONFIG = 10;
   }
 
   /*
