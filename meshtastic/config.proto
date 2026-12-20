@@ -833,6 +833,12 @@ message Config {
 
     /* Use the locally provisioned CA instead of the firmware trust store. */
     bool use_custom_ca = 6 [(meshtastic.field_metadata) = {label: "Use custom CA"}];
+
+    /* Skip authentication server certificate and DNS-name validation. */
+    bool ignore_server_certificate = 7 [(meshtastic.field_metadata) = {
+      label: "Ignore server certificate"
+      description: "Do not validate the authentication server certificate."
+    }];
   }
 
   /*
